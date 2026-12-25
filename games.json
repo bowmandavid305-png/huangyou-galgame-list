@@ -1584,6 +1584,39 @@
    "online": false
   },
   {
+   "id": "desertstalker",
+   "name": "沙漠追猎者",
+   "name_hant": "沙漠追獵者",
+   "about": "穿越荒漠与遗迹据点的 3D 冒险视觉小说，在旅途中结识伙伴并推进多线剧情",
+   "about_hant": "穿越荒漠與遺蹟據點的 3D 冒險視覺小說，在旅途中結識夥伴並推進多線劇情",
+   "original": "Desert Stalker",
+   "part": "自由日程沙盒",
+   "play": [
+    "自由日程沙盒",
+    "视觉小说",
+    "点击探索",
+    "养成调教"
+   ],
+   "score": 0,
+   "hours": 0,
+   "url": "https://huangyouku.com/g/desertstalker",
+   "android": {
+    "file": "DesertStalker-v0.22.4-Android.apk",
+    "size": 3281090508,
+    "sha256": "918e9bb5bbd024df2b130bb6882560d3e00331a50addcfde9446d770bb1e6bf1",
+    "version": "v0.22.4",
+    "scanned": ""
+   },
+   "windows": {
+    "file": "DesertStalker-v0.22.4-CN.zip",
+    "size": 7916669999,
+    "sha256": "d55b79c5eef3066055a2b4b21ffe92d248baf66f90baa0f2e13dab61ded1dd4c",
+    "version": "v0.22.4",
+    "scanned": ""
+   },
+   "online": true
+  },
+  {
    "id": "devoted-wife",
    "name": "忠诚的妻子",
    "name_hant": "忠誠的妻子",
@@ -3073,6 +3106,38 @@
    "online": true
   },
   {
+   "id": "huoyingdeyangzi",
+   "name": "火影的养子",
+   "name_hant": "火影的養子",
+   "about": "在忍者村落里推进多条角色日常与剧情分支的同人视觉小说",
+   "about_hant": "在忍者村落裡推進多條角色日常與劇情分支的同人視覺小說",
+   "original": "Konoha Milfs",
+   "part": "自由日程沙盒",
+   "play": [
+    "自由日程沙盒",
+    "视觉小说",
+    "点击探索"
+   ],
+   "score": 0,
+   "hours": 0,
+   "url": "https://huangyouku.com/g/huoyingdeyangzi",
+   "android": {
+    "file": "HokagesAdoptedSon-v1.3-Android.apk",
+    "size": 2172771502,
+    "sha256": "c4d7b9ffdc3137a337fd443f1a81bb7643893d2b9de16a5dd6c20c6507b0593b",
+    "version": "v1.3",
+    "scanned": ""
+   },
+   "windows": {
+    "file": "HokagesAdoptedSon-v1.3-CN.zip",
+    "size": 2106930314,
+    "sha256": "58be721bfed55f68a81aa053057d34292dacddb692477290b377a63c6b7b7ad8",
+    "version": "v1.3",
+    "scanned": ""
+   },
+   "online": true
+  },
+  {
    "id": "imouto-netori",
    "name": "妹妹寝取",
    "name_hant": "妹妹寢取",
@@ -3477,6 +3542,39 @@
     "scanned": "2026-12-24"
    },
    "windows": null,
+   "online": true
+  },
+  {
+   "id": "kangnaixinjulebu",
+   "name": "康乃馨俱乐部",
+   "name_hant": "康乃馨俱樂部",
+   "about": "以现代城市街区与夜生活为舞台的长篇 3D 剧情视觉小说",
+   "about_hant": "以現代城市街區與夜生活為舞台的長篇 3D 劇情視覺小說",
+   "original": "Pale Carnations",
+   "part": "自由日程沙盒",
+   "play": [
+    "视觉小说",
+    "自由日程沙盒",
+    "时间管理",
+    "点击探索"
+   ],
+   "score": 0,
+   "hours": 0,
+   "url": "https://huangyouku.com/g/kangnaixinjulebu",
+   "android": {
+    "file": "PaleCarnations-Ch4Up7-Android.apk",
+    "size": 4037004796,
+    "sha256": "3ce9d4bf095740add2d5dd75b57fe9d6eb5ba68ee76d5787042c0e7499214147",
+    "version": "Ch4Up7",
+    "scanned": ""
+   },
+   "windows": {
+    "file": "PaleCarnations-Ch4Up6-CN.zip",
+    "size": 13798966319,
+    "sha256": "1ed053ee8e83075b5bacd4629b4c6ab6f521cba8876436baf427c68f3757f4f9",
+    "version": "Ch.4 Up.6",
+    "scanned": ""
+   },
    "online": true
   },
   {
@@ -4249,7 +4347,7 @@
     "size": 2492730490,
     "sha256": "e86bed7cd752b030a87ed1e4675079f26396aed1c5cbf8e8a0352b56921dda01",
     "version": "v1.1.3",
-    "scanned": ""
+    "scanned": "2026-12-25"
    },
    "online": false
   },
@@ -4283,7 +4381,7 @@
     "size": 1884151040,
     "sha256": "c8687f9214677668050178aad6ca5c5cd80c6e6ba5b9c85829d92ab5cb3326b1",
     "version": "2.2",
-    "scanned": ""
+    "scanned": "2026-12-25"
    },
    "online": false
   },
@@ -4788,11 +4886,11 @@
     "scanned": "2026-12-24"
    },
    "windows": {
-    "file": "mind-control-twisted-thoughts-windows-261210.zip",
-    "size": 2543777054,
-    "sha256": "f8f3f79515c16897a2aa22707d2afa6cf950c75d68f5458fdd42e96becfc2507",
-    "version": "v0.3",
-    "scanned": "2026-12-10"
+    "file": "mind-control-twisted-thoughts-windows-261225.zip",
+    "size": 2504158084,
+    "sha256": "b32942c9d37df972837793cab5b2f4e8fbfbc39e67d7885384426d1849295fba",
+    "version": "v0.35",
+    "scanned": "2026-12-25"
    },
    "online": true
   },
@@ -5070,11 +5168,11 @@
     "scanned": "2026-12-06"
    },
    "windows": {
-    "file": "my-sister-and-i-windows-260904.zip",
-    "size": 3570872198,
-    "sha256": "a01be193faec4313a9a6917ea6256b5d70084d43decda911b6f9e73fb85a0fe4",
-    "version": "v0.9",
-    "scanned": "2026-12-24"
+    "file": "my-sister-and-i-windows-261225.zip",
+    "size": 3845957076,
+    "sha256": "a515b375d9af5415c79a2cdeae9af47fee577785fd995aa2445bc167d41f5ebf",
+    "version": "v0.10",
+    "scanned": "2026-12-25"
    },
    "online": true
   },
@@ -5106,6 +5204,40 @@
     "sha256": "f1caf355581ae2e87f5de839c77f614bd624b52ea4cfd7a623b8cc89e3cbe046",
     "version": "V1.9.0",
     "scanned": "2026-12-25"
+   },
+   "online": true
+  },
+  {
+   "id": "nadiyazhibao",
+   "name": "纳迪亚之宝",
+   "name_hant": "納迪亞之寶",
+   "about": "在海滨小镇与古老神庙间寻宝解谜，收集道具并合成关键物品推进主线",
+   "about_hant": "在海濱小鎮與古老神廟間尋寶解謎，收集道具併合成關鍵物品推進主線",
+   "original": "Treasure of Nadia",
+   "part": "自由日程沙盒",
+   "play": [
+    "自由日程沙盒",
+    "点击探索",
+    "解谜逃脱",
+    "视觉小说",
+    "小游戏合集"
+   ],
+   "score": 0,
+   "hours": 0,
+   "url": "https://huangyouku.com/g/nadiyazhibao",
+   "android": {
+    "file": "TreasureOfNadia-v11136-Android.apk",
+    "size": 1931852507,
+    "sha256": "4013839b3384411f9d5e7215eba0971e73c7047e952d919996895ddba7c5329d",
+    "version": "V11136",
+    "scanned": ""
+   },
+   "windows": {
+    "file": "TreasureOfNadia-v11136-CN.zip",
+    "size": 8091858627,
+    "sha256": "488b57b84b6c9631398fd01b330ebd095d653604dff63e9097ec16c64ebd7b1e",
+    "version": "V11136",
+    "scanned": ""
    },
    "online": true
   },
@@ -5424,6 +5556,39 @@
     "sha256": "9325d992e24a59e111d0b56ba845f0c376277bccfa44f59d0fd90c95509d4f92",
     "version": "5.1.20",
     "scanned": "2026-12-25"
+   },
+   "online": false
+  },
+  {
+   "id": "ntrlegend",
+   "name": "NTR传说",
+   "name_hant": "NTR傳說",
+   "about": "2D 像素风格的公寓日常互动模拟游戏",
+   "about_hant": "2D 像素風格的公寓日常互動模擬遊戲",
+   "original": "NTR伝説",
+   "part": "经营养成",
+   "play": [
+    "养成调教",
+    "时间管理",
+    "点击探索"
+   ],
+   "score": 0,
+   "hours": 0,
+   "url": "https://huangyouku.com/g/ntrlegend",
+   "android": {
+    "file": "NTRLegend-v1.0.2-Android.apk",
+    "size": 958326737,
+    "sha256": "a746c8f2e5a27aa28aaf131dc2047b208c95bc0fd5fb496962b7796012036b8d",
+    "version": "v1.0.2",
+    "scanned": "",
+    "first_run": "第一次打开要解压运行环境，手机先留 3 GB 空间"
+   },
+   "windows": {
+    "file": "NTRLegend-v1.0.2-CN.zip",
+    "size": 419674911,
+    "sha256": "f8564a33806eac5a81e10d5b584f3ea4e22a1b0287ff47d410c33a51aba2c980",
+    "version": "v1.0.2",
+    "scanned": ""
    },
    "online": false
   },
@@ -6255,6 +6420,39 @@
     "sha256": "a9bbc4372d2654f17a63c6c865faea7ac43758dd0131caef9790f4f2c7951dfb",
     "version": "v0.4",
     "scanned": "2026-12-24"
+   },
+   "online": true
+  },
+  {
+   "id": "princesssynergy",
+   "name": "公主协同效应",
+   "name_hant": "公主協同效應",
+   "about": "像素奇幻角色扮演，在 75 张地图与迷宫之间探索、挑战强敌并收集回想",
+   "about_hant": "像素奇幻角色扮演，在 75 張地圖與迷宮之間探索、挑戰強敵並收集回想",
+   "original": "プリンセスシナジー",
+   "part": "角色扮演 RPG",
+   "play": [
+    "卡牌构筑DBG",
+    "回合制RPG",
+    "地牢探索",
+    "时间管理"
+   ],
+   "score": 0,
+   "hours": 0,
+   "url": "https://huangyouku.com/g/princesssynergy",
+   "android": {
+    "file": "PrincessSynergy-v1.0.28-Android.apk",
+    "size": 1975700337,
+    "sha256": "028b74aaae0ea6cd98bc563c71433e38f17494222cc5174b57686c9c5a5f7e37",
+    "version": "v1.0.28",
+    "scanned": ""
+   },
+   "windows": {
+    "file": "PrincessSynergy-v1.0.28-CN.zip",
+    "size": 1996970091,
+    "sha256": "a401550e3167f2b9df426e87a352c0fd1e67e9afe899e3e6a191b50f2f5d87fc",
+    "version": "v1.0.28",
+    "scanned": ""
    },
    "online": true
   },
@@ -8293,6 +8491,38 @@
    "online": false
   },
   {
+   "id": "toweroftrample",
+   "name": "践踏之塔",
+   "name_hant": "踐踏之塔",
+   "about": "像素风攀塔角色扮演，在 162 张主线地图与双打支线之间逐层探索",
+   "about_hant": "像素風攀塔角色扮演，在 162 張主線地圖與雙打支線之間逐層探索",
+   "original": "Tower of Trample",
+   "part": "角色扮演 RPG",
+   "play": [
+    "回合制RPG",
+    "QTE",
+    "养成调教"
+   ],
+   "score": 0,
+   "hours": 0,
+   "url": "https://huangyouku.com/g/toweroftrample",
+   "android": {
+    "file": "TowerOfTrample-v1.16.22-Android.apk",
+    "size": 294862829,
+    "sha256": "1021919bd970fe6f2fdee4c529ef6fbc8b52f78473aa1bbff605f974a0fd2544",
+    "version": "v1.16.22",
+    "scanned": ""
+   },
+   "windows": {
+    "file": "TowerOfTrample-v1.18.0.4-CN.zip",
+    "size": 1791658331,
+    "sha256": "6deeef08738413317a994e8fb1bf6ab4031922d7db55a585a3fe80145dccc22d",
+    "version": "v1.18.0.4",
+    "scanned": ""
+   },
+   "online": false
+  },
+  {
    "id": "tsukikage-no-simulacre",
    "name": "月影魅像 解放之羽",
    "name_hant": "月影魅像 解放之羽",
@@ -9149,6 +9379,37 @@
    "online": false
   },
   {
+   "id": "youyudeanna",
+   "name": "忧郁的安娜",
+   "name_hant": "憂鬱的安娜",
+   "about": "被困在幽暗古堡里的横版像素解谜探索，一路躲开机关与怪物寻找出口",
+   "about_hant": "被困在幽暗古堡裡的橫向捲軸像素解謎探索，一路躲開機關與怪物尋找出口",
+   "original": "",
+   "part": "动作和其他",
+   "play": [
+    "横版动作",
+    "解谜逃脱"
+   ],
+   "score": 0,
+   "hours": 0,
+   "url": "https://huangyouku.com/g/youyudeanna",
+   "android": {
+    "file": "Melancholianna-Android.apk",
+    "size": 673045814,
+    "sha256": "ffeee522d28e8fc7c76af3b96ae6af819fcc5e1ab579cd20b2b9d44d969ec21e",
+    "version": "汉化版",
+    "scanned": ""
+   },
+   "windows": {
+    "file": "Melancholianna-CN.zip",
+    "size": 700088843,
+    "sha256": "cbdf2c339f7f0862457036b32f4cf1fe33643cd0abde788b26006481377e38c7",
+    "version": "汉化版",
+    "scanned": ""
+   },
+   "online": true
+  },
+  {
    "id": "yukemuri-hitozuma-bojou-tabi",
    "name": "汤烟人妻慕情旅",
    "name_hant": "湯煙人妻慕情旅",
@@ -9198,6 +9459,38 @@
    "online": false
   },
   {
+   "id": "yuzhongdeguaiwu",
+   "name": "雨中的怪物",
+   "name_hant": "雨中的怪物",
+   "about": "连日阴雨的小镇冒险角色扮演，按天逛街、收集线索并解锁多条剧情分支",
+   "about_hant": "連日陰雨的小鎮冒險角色扮演，按天逛街、收集線索並解鎖多條劇情分支",
+   "original": "雨のバケモノ",
+   "part": "自由日程沙盒",
+   "play": [
+    "自由日程沙盒",
+    "小游戏合集",
+    "文字冒险多选项"
+   ],
+   "score": 0,
+   "hours": 0,
+   "url": "https://huangyouku.com/g/yuzhongdeguaiwu",
+   "android": {
+    "file": "RainMonster-v1.05-Android.apk",
+    "size": 1217946884,
+    "sha256": "7bf41a3a9b119807d935149b52eeed2ed94856e4fd68772a18ebcbe9e96bc355",
+    "version": "v1.05",
+    "scanned": ""
+   },
+   "windows": {
+    "file": "RainMonster-v1.05-CN.zip",
+    "size": 5988484989,
+    "sha256": "e538e484fe1f2bfb093e06bf526388bcd89f46e7d3584805687b50c93feef6ea",
+    "version": "v1.05",
+    "scanned": ""
+   },
+   "online": true
+  },
+  {
    "id": "zettai-junshu",
    "name": "绝对遵守☆强制造人许可证",
    "name_hant": "絕對遵守☆強制造人許可證",
@@ -9221,7 +9514,124 @@
    },
    "windows": null,
    "online": true
+  },
+  {
+   "id": "zombiesretreat",
+   "name": "僵尸生活",
+   "name_hant": "殭屍生活",
+   "about": "末日佐米营地的像素生存角色扮演，白天搜寻物资、整修据点并推进故事",
+   "about_hant": "末日佐米營地的像素生存角色扮演，白天搜尋物資、整修據點並推進故事",
+   "original": "Zombie's Retreat 2: Gridlocked",
+   "part": "动作和其他",
+   "play": [
+    "生存建造",
+    "自由日程沙盒",
+    "恋爱模拟"
+   ],
+   "score": 0,
+   "hours": 0,
+   "url": "https://huangyouku.com/g/zombiesretreat",
+   "android": {
+    "file": "ZombiesRetreat2-v1.0.2-Android.apk",
+    "size": 1936972839,
+    "sha256": "c8b45bfa2111ef48028f20a5f373532a88129b55aa5cca7de9b5e58c05e683fb",
+    "version": "v1.0.2",
+    "scanned": ""
+   },
+   "windows": {
+    "file": "ZombiesRetreat2-v1.0.2-CN.zip",
+    "size": 1986392034,
+    "sha256": "d35485a63312ae87cf5d37dfbeb44bdbd6aba36de765016fa2e301679dd05aea",
+    "version": "v1.0.2",
+    "scanned": ""
+   },
+   "online": true
   }
  ],
- "changes": []
+ "changes": [
+  [
+   "2026-12-26",
+   "zombiesretreat",
+   "僵尸生活",
+   "殭屍生活",
+   "新增"
+  ],
+  [
+   "2026-12-26",
+   "desertstalker",
+   "沙漠追猎者",
+   "沙漠追獵者",
+   "新增"
+  ],
+  [
+   "2026-12-26",
+   "princesssynergy",
+   "公主协同效应",
+   "公主協同效應",
+   "新增"
+  ],
+  [
+   "2026-12-26",
+   "ntrlegend",
+   "NTR传说",
+   "NTR傳說",
+   "新增"
+  ],
+  [
+   "2026-12-26",
+   "nadiyazhibao",
+   "纳迪亚之宝",
+   "納迪亞之寶",
+   "新增"
+  ],
+  [
+   "2026-12-26",
+   "kangnaixinjulebu",
+   "康乃馨俱乐部",
+   "康乃馨俱樂部",
+   "新增"
+  ],
+  [
+   "2026-12-26",
+   "huoyingdeyangzi",
+   "火影的养子",
+   "火影的養子",
+   "新增"
+  ],
+  [
+   "2026-12-26",
+   "toweroftrample",
+   "践踏之塔",
+   "踐踏之塔",
+   "新增"
+  ],
+  [
+   "2026-12-26",
+   "yuzhongdeguaiwu",
+   "雨中的怪物",
+   "雨中的怪物",
+   "新增"
+  ],
+  [
+   "2026-12-26",
+   "my-sister-and-i",
+   "我与妹妹",
+   "我與妹妹",
+   "换了电脑版，v0.9 → v0.10"
+  ],
+  [
+   "2026-12-26",
+   "mind-control-twisted-thoughts",
+   "心灵控制：扭曲的思绪",
+   "心靈控制：扭曲的思緒",
+   "换了电脑版，v0.3 → v0.35"
+  ],
+  [
+   "2026-12-26",
+   "youyudeanna",
+   "忧郁的安娜",
+   "憂鬱的安娜",
+   "新增"
+  ]
+ ]
 }
