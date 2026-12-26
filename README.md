@@ -20,6 +20,7 @@
 
 | 日⁠期 | 游⁠戏 | 变⁠动 |
 |---|---|---|
+| 2026-12-26 | [管理员的窥视](https://huangyouku.com/g/peepingdormmanager) | 换了安卓包，1.1.0 → 1.2.0 |
 | 2026-12-26 | [和存在感薄弱妹妹一起的简单生活](https://huangyouku.com/g/cunzaiganmeimei) | 换了安卓包，v1.5.2 rev2 → v1.5.8 rev3 |
 | 2026-12-26 | [和存在感薄弱妹妹一起的简单生活](https://huangyouku.com/g/cunzaiganmeimei) | 换了电脑版，v1.5.2 rev2 → v1.5.8 rev3 |
 | 2026-12-26 | [棘罪修女 ThornSin](https://huangyouku.com/g/jizuixiunv) | 换了电脑版 |
@@ -31,7 +32,6 @@
 | 2026-12-26 | [管理员的窥视](https://huangyouku.com/g/peepingdormmanager) | 换了电脑版，1.1.0 → 1.2.0 |
 | 2026-12-26 | [新生也疯狂 第3季](https://huangyouku.com/g/xinshengyefengkuang) | 换了安卓包 |
 | 2026-12-26 | [修干嘛？二手3C店的闇营业](https://huangyouku.com/g/xiuganma) | 换了电脑版 |
-| 2026-12-26 | [救生员狂热](https://huangyouku.com/g/lifeguardholic) | 换了电脑版 |
 
 ## 热门 20 款
 
@@ -354,7 +354,7 @@
 | [哥布林巢穴 统一版](https://huangyouku.com/g/gebulinchaoxue) | ゴブリンの巣穴 | 时间管理、战棋SRPG | 3.61 GB \* | 3.61 GB | — | 2026-12-25 |
 | [夏色四叶草](https://huangyouku.com/g/summerclover) | 夏色クローバー | 恋爱模拟、时间管理 | 566 MB \* | 4.71 GB | — | — |
 | [幸福家里蹲的养成方法](https://huangyouku.com/g/neet-no-sodatekata) | 幸せなニートの育て方 | 养成调教、触摸互动 | 803 MB | 867 MB | ✓ | 2026-12-01 |
-| [管理员的窥视](https://huangyouku.com/g/peepingdormmanager) | Peeping Dorm Manager | 点击探索、自由日程沙盒 | 1.52 GB | 1.24 GB | — | — |
+| [管理员的窥视](https://huangyouku.com/g/peepingdormmanager) | Peeping Dorm Manager | 点击探索、自由日程沙盒 | 1.56 GB | 1.24 GB | — | — |
 | [修干嘛？二手3C店的闇营业](https://huangyouku.com/g/xiuganma) | Sex, Secrets & Used Tech | 时间管理、点击探索 | 1.95 GB \* | 1.44 GB | — | — |
 | [救生员狂热](https://huangyouku.com/g/lifeguardholic) | Lifeguard Holic | 经营店铺城镇、时间管理 | 566 MB \* | 1.88 GB | — | — |
 | [极道无赖EX：女警鲇川光](https://huangyouku.com/g/jidaowulai) | 極道無頼EX:女警・鮎川光--処女が変態に変わる分かれ道 | 时间管理 | 1.13 GB | 1.06 GB | — | — |

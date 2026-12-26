@@ -360,7 +360,7 @@
 | 打工妻子的情事 | 安卓 | part-tsuma-no-jouji-android-261224.apk | 604693184 | 2026-12-24 | `9441ae5cdd1c9327f19ce6fdabdd002424dcf70765d96ba3562727d87fb16784` |
 | 欲望之路 | 安卓 | path-of-desire-android-261223.apk | 667561792 | 2026-12-23 | `4f7a46918d3566868ffff7dd23d863107c57e59902b22ebc0097f1a0f40a429e` |
 | 欲望之路 | Windows | path-of-desire-windows-260911.zip | 1179727198 | 2026-12-18 | `79fc877218db568d6c6c409fe398f1a71c4ef49c5e239c3d6edf3cc0c09fec00` |
-| 管理员的窥视 | 安卓 | Peeping-Dorm-Manager-v1.1.0-Android-v50.apk | 1519085451 | 2026-12-25 | `e2dfae55a259744c936bb40135eb5e0037085f8ef17c6111f994a6dc0409f96e` |
+| 管理员的窥视 | 安卓 | Peeping-Dorm-Manager-v1.2.0-Android-v55.apk | 1562834827 | — | `d33d7d867c2b90646c7749ab1ec07cf4f59ef25822f722cde05f85c846a897de` |
 | 管理员的窥视 | Windows | Peeping-Dorm-Manager-v1.2.0-CN.zip | 1244705611 | — | `69f9ee0de20ec43b9ebffc3796851462cf0dad5edad44aecc3f99bf02e9e5a41` |
 | 办公室的窥视 | 安卓 | PeepingOfficeWorker-v1.3.2-Android-r2.apk | 565921604 | — | `169ef0b4ce518f39fee45a00a132b6472ef42fdbeebc294a9c4ec52536596951` |
 | 办公室的窥视 | Windows | PeepingOfficeWorker-v1.3.2-CN.zip | 2223335257 | 2026-12-25 | `48cef9cb574572b0fd15912e1cde6e6387377756050a1be68bdb4dd3ff8d1920` |

@@ -6218,11 +6218,11 @@
    "hours": 0,
    "url": "https://huangyouku.com/g/peepingdormmanager",
    "android": {
-    "file": "Peeping-Dorm-Manager-v1.1.0-Android-v50.apk",
-    "size": 1519085451,
-    "sha256": "e2dfae55a259744c936bb40135eb5e0037085f8ef17c6111f994a6dc0409f96e",
-    "version": "1.1.0",
-    "scanned": "2026-12-25"
+    "file": "Peeping-Dorm-Manager-v1.2.0-Android-v55.apk",
+    "size": 1562834827,
+    "sha256": "d33d7d867c2b90646c7749ab1ec07cf4f59ef25822f722cde05f85c846a897de",
+    "version": "1.2.0",
+    "scanned": ""
    },
    "windows": {
     "file": "Peeping-Dorm-Manager-v1.2.0-CN.zip",
@@ -9551,6 +9551,13 @@
  "changes": [
   [
    "2026-12-26",
+   "peepingdormmanager",
+   "管理员的窥视",
+   "管理員的窺視",
+   "换了安卓包，1.1.0 → 1.2.0"
+  ],
+  [
+   "2026-12-26",
    "cunzaiganmeimei",
    "和存在感薄弱妹妹一起的简单生活",
    "和存在感薄弱妹妹一起的簡單生活",
@@ -9820,13 +9827,6 @@
    "ntrlegend",
    "NTR传说",
    "NTR傳說",
-   "新增"
-  ],
-  [
-   "2026-12-26",
-   "nadiyazhibao",
-   "纳迪亚之宝",
-   "納迪亞之寶",
    "新增"
   ]
  ]

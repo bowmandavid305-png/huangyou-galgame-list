@@ -20,6 +20,7 @@ Android 直裝 **323** 款，電腦版 **223** 款，蘋果手機能線上玩 **
 
 | 日⁠期 | 遊⁠戲 | 變⁠動 |
 |---|---|---|
+| 2026-12-26 | [管理員的窺視](https://huangyouku.com/zh-hant/g/peepingdormmanager) | 換了 Android 包，1.1.0 → 1.2.0 |
 | 2026-12-26 | [和存在感薄弱妹妹一起的簡單生活](https://huangyouku.com/zh-hant/g/cunzaiganmeimei) | 換了 Android 包，v1.5.2 rev2 → v1.5.8 rev3 |
 | 2026-12-26 | [和存在感薄弱妹妹一起的簡單生活](https://huangyouku.com/zh-hant/g/cunzaiganmeimei) | 換了電腦版，v1.5.2 rev2 → v1.5.8 rev3 |
 | 2026-12-26 | [棘罪修女 ThornSin](https://huangyouku.com/zh-hant/g/jizuixiunv) | 換了電腦版 |
@@ -31,7 +32,6 @@ Android 直裝 **323** 款，電腦版 **223** 款，蘋果手機能線上玩 **
 | 2026-12-26 | [管理員的窺視](https://huangyouku.com/zh-hant/g/peepingdormmanager) | 換了電腦版，1.1.0 → 1.2.0 |
 | 2026-12-26 | [新生也瘋狂 第3季](https://huangyouku.com/zh-hant/g/xinshengyefengkuang) | 換了 Android 包 |
 | 2026-12-26 | [修幹嘛？二手3C店的闇營業](https://huangyouku.com/zh-hant/g/xiuganma) | 換了電腦版 |
-| 2026-12-26 | [救生員狂熱](https://huangyouku.com/zh-hant/g/lifeguardholic) | 換了電腦版 |
 
 ## 熱門 20 款
 
@@ -354,7 +354,7 @@ Android 直裝 **323** 款，電腦版 **223** 款，蘋果手機能線上玩 **
 | [哥布林巢穴 統一版](https://huangyouku.com/zh-hant/g/gebulinchaoxue) | ゴブリンの巣穴 | 時間管理、戰棋SRPG | 3.61 GB \* | 3.61 GB | — | 2026-12-25 |
 | [夏色四葉草](https://huangyouku.com/zh-hant/g/summerclover) | 夏色クローバー | 戀愛模擬、時間管理 | 566 MB \* | 4.71 GB | — | — |
 | [幸福家裡蹲的養成方法](https://huangyouku.com/zh-hant/g/neet-no-sodatekata) | 幸せなニートの育て方 | 養成調教、觸摸互動 | 803 MB | 867 MB | ✓ | 2026-12-01 |
-| [管理員的窺視](https://huangyouku.com/zh-hant/g/peepingdormmanager) | Peeping Dorm Manager | 點擊探索、自由日程沙盒 | 1.52 GB | 1.24 GB | — | — |
+| [管理員的窺視](https://huangyouku.com/zh-hant/g/peepingdormmanager) | Peeping Dorm Manager | 點擊探索、自由日程沙盒 | 1.56 GB | 1.24 GB | — | — |
 | [修幹嘛？二手3C店的闇營業](https://huangyouku.com/zh-hant/g/xiuganma) | Sex, Secrets & Used Tech | 時間管理、點擊探索 | 1.95 GB \* | 1.44 GB | — | — |
 | [救生員狂熱](https://huangyouku.com/zh-hant/g/lifeguardholic) | Lifeguard Holic | 經營店鋪城鎮、時間管理 | 566 MB \* | 1.88 GB | — | — |
 | [極道無賴EX：女警鯰川光](https://huangyouku.com/zh-hant/g/jidaowulai) | 極道無頼EX:女警・鮎川光--処女が変態に変わる分かれ道 | 時間管理 | 1.13 GB | 1.06 GB | — | — |
