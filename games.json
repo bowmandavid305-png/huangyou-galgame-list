@@ -529,6 +529,37 @@
    "online": true
   },
   {
+   "id": "angelite",
+   "name": "天使石",
+   "name_hant": "天使石",
+   "about": "在奇幻世界与寻找宝石的少女结伴旅行，探索城镇与迷宫、进行回合制战斗的RPG。",
+   "about_hant": "在奇幻世界與尋找寶石的少女結伴旅行，探索城鎮與迷宮、進行回合制戰鬥的RPG。",
+   "original": "Angelite-エンゼライト-",
+   "part": "角色扮演 RPG",
+   "play": [
+    "回合制RPG",
+    "地牢探索"
+   ],
+   "score": 0,
+   "hours": 0,
+   "url": "https://huangyouku.com/g/angelite",
+   "android": {
+    "file": "angelite-android-261221.apk",
+    "size": 200248474,
+    "sha256": "c412400fd9e438781603dbf2fecd2229eac0a21fd5ca9a32cde9fa39ac9a27b6",
+    "version": "",
+    "scanned": "2026-12-21"
+   },
+   "windows": {
+    "file": "angelite-windows-261117.zip",
+    "size": 259754407,
+    "sha256": "bf1458ad012399217ec7d1f70a006b08c4a5272f40d75ee213274d7661c95df0",
+    "version": "",
+    "scanned": "2026-12-25"
+   },
+   "online": true
+  },
+  {
    "id": "aoi-sora-no-camus",
    "name": "青空下的加缪",
    "name_hant": "青空下的加繆",
@@ -913,6 +944,38 @@
    "online": false
   },
   {
+   "id": "bodycount",
+   "name": "斩男无数：快感与生存",
+   "name_hant": "斬男無數：快感與生存",
+   "about": "现代都市题材的 3D 渲染视觉小说：为奶奶的药费在酒吧打工的雅娜，靠一次次选择决定收入与去向。",
+   "about_hant": "現代都市題材的 3D 渲染視覺小說：為奶奶的藥費在酒吧打工的雅娜，靠一次次選擇決定收入與去向。",
+   "original": "Bodycount",
+   "part": "剧情冒险",
+   "play": [
+    "视觉小说",
+    "文字冒险多选项",
+    "恋爱模拟"
+   ],
+   "score": 0,
+   "hours": 0,
+   "url": "https://huangyouku.com/g/bodycount",
+   "android": {
+    "file": "bodycount-android-261108.apk",
+    "size": 1896748239,
+    "sha256": "ff1c4cb246177c31aac060b391f00f93efbcae9e9a4139609ac66c278cd8865f",
+    "version": "v0.2",
+    "scanned": "2026-12-01"
+   },
+   "windows": {
+    "file": "bodycount-windows-260904.zip",
+    "size": 1887372874,
+    "sha256": "29515e7c0652c05f4dcdcfc259f033e374827dc3ebdf40d30e331239a948f7dc",
+    "version": "v0.2",
+    "scanned": "2026-12-25"
+   },
+   "online": true
+  },
+  {
    "id": "bright-lord",
    "name": "光明之主",
    "name_hant": "光明之主",
@@ -1246,6 +1309,37 @@
     "sha256": "50cc2153d4af02d562a72a18293e40e6855b0dcc148014c569dbd1e3df1cd286",
     "version": "2.00",
     "scanned": "2026-12-24"
+   },
+   "online": true
+  },
+  {
+   "id": "coffee-break",
+   "name": "咖啡时间：神秘诱惑",
+   "name_hant": "咖啡時間：神秘誘惑",
+   "about": "在现代办公室里喝咖啡、带新人、应付同事的 3DCG 视觉小说，对话选项累积好感并分叉后续剧情。",
+   "about_hant": "在現代辦公室裡喝咖啡、帶新人、應付同事的 3DCG 視覺小說，對話選項累積好感並分叉後續劇情。",
+   "original": "Coffee Break",
+   "part": "剧情冒险",
+   "play": [
+    "视觉小说",
+    "文字冒险多选项"
+   ],
+   "score": 0,
+   "hours": 0,
+   "url": "https://huangyouku.com/g/coffee-break",
+   "android": {
+    "file": "coffee-break-android-260823.apk",
+    "size": 1775329943,
+    "sha256": "3b2c780dd802d21423a54b44decc4d03421bffc71ee6a14efe01b8549c023d4e",
+    "version": "v0.24",
+    "scanned": "2026-12-01"
+   },
+   "windows": {
+    "file": "coffee-break-windows-260905.zip",
+    "size": 1727477100,
+    "sha256": "1fac72d65eb20f58a680c9584e59b27ee9309b63453b918917215de510eb458b",
+    "version": "v0.24",
+    "scanned": "2026-12-01"
    },
    "online": true
   },
@@ -1935,6 +2029,38 @@
    "online": false
   },
   {
+   "id": "erren-shenghuo",
+   "name": "二人生活",
+   "name_hant": "二人生活",
+   "about": "现代都市中，男性教师与因火灾暂住的女学生澪共同生活，按天安排工作、购物与夜间互动的时间管理养成游戏。",
+   "about_hant": "現代都市中，男性教師與因火災暫住的女學生澪共同生活，按天安排工作、購物與夜間互動的時間管理養成遊戲。",
+   "original": "ふたりぐらし",
+   "part": "经营养成",
+   "play": [
+    "时间管理",
+    "触摸互动",
+    "视觉小说"
+   ],
+   "score": 0,
+   "hours": 0,
+   "url": "https://huangyouku.com/g/erren-shenghuo",
+   "android": {
+    "file": "erren-shenghuo-android-261223.apk",
+    "size": 441321793,
+    "sha256": "304fdf0382c58ac703c5073fc1dc5eb5ed9269add638268a575ba7f74ca5724e",
+    "version": "",
+    "scanned": "2026-12-23"
+   },
+   "windows": {
+    "file": "erren-shenghuo-windows-261123.zip",
+    "size": 511795457,
+    "sha256": "84a2d80940c13d988e78ed69611914742b7c4e3d600c96be3f110abc4ea2fc4c",
+    "version": "",
+    "scanned": "2026-12-25"
+   },
+   "online": false
+  },
+  {
    "id": "eternumplay",
    "name": "永恒世界",
    "name_hant": "永恆世界",
@@ -2182,6 +2308,38 @@
     "sha256": "bd70b3e5e9b24eefb691107a7a4d3a4e6798e9b7c3daf56e49c3739261ac2430",
     "version": "",
     "scanned": "2026-12-24"
+   },
+   "online": true
+  },
+  {
+   "id": "friendship-with-benefits",
+   "name": "炮友关系：肉体之交",
+   "name_hant": "炮友關係：肉體之交",
+   "about": "在奇幻小镇阿卡迪亚按天生活，选择地点与角色互动、工作赚钱并推进多条角色路线的沙盒视觉小说。",
+   "about_hant": "在奇幻小鎮阿卡迪亞按天生活，選擇地點與角色互動、工作賺錢並推進多條角色路線的沙盒視覺小說。",
+   "original": "Friendship with Benefits",
+   "part": "自由日程沙盒",
+   "play": [
+    "自由日程沙盒",
+    "视觉小说",
+    "文字冒险多选项"
+   ],
+   "score": 0,
+   "hours": 0,
+   "url": "https://huangyouku.com/g/friendship-with-benefits",
+   "android": {
+    "file": "friendship-with-benefits-android-261108.apk",
+    "size": 838427259,
+    "sha256": "c15128f03e55940e40c331621c492145a3fb74a9a8deaf5be2db66e4ba0297bd",
+    "version": "v2.0b",
+    "scanned": "2026-12-01"
+   },
+   "windows": {
+    "file": "friendship-with-benefits-windows-260904.zip",
+    "size": 865007837,
+    "sha256": "d0fb320da8e770b05db54c03861102e1bb21f896383611f4aeeeaee341b15de2",
+    "version": "v2.0b",
+    "scanned": "2026-12-01"
    },
    "online": true
   },
@@ -2459,6 +2617,38 @@
     "size": 2402418316,
     "sha256": "8adf3a64db3846afe51716320eb46eb90f5ff3b96104d84857d6558ac97720c5",
     "version": "v0.4.7",
+    "scanned": "2026-12-24"
+   },
+   "online": true
+  },
+  {
+   "id": "going-over",
+   "name": "跨界沉沦：性爱摔跤秀",
+   "name_hant": "跨界沉淪：性愛摔跤秀",
+   "about": "身败名裂的女摔跤手进入摔跤与现场表演结合的新行业，在分支剧情中周旋于赛事、对手与社交场合。",
+   "about_hant": "身敗名裂的女摔跤手進入摔跤與現場表演結合的新行業，在分支劇情中周旋於賽事、對手與社交場合。",
+   "original": "Going Over",
+   "part": "剧情冒险",
+   "play": [
+    "视觉小说",
+    "文字冒险多选项",
+    "恋爱模拟"
+   ],
+   "score": 0,
+   "hours": 0,
+   "url": "https://huangyouku.com/g/going-over",
+   "android": {
+    "file": "going-over-android-260831.apk",
+    "size": 2950489487,
+    "sha256": "bef2d76e081159eba92edbb2ce29ee30e2c944f6140dfd88e8b4cb8dc6d70cd4",
+    "version": "v1.1",
+    "scanned": "2026-12-01"
+   },
+   "windows": {
+    "file": "going-over-windows-260905.zip",
+    "size": 2916374420,
+    "sha256": "264d78a1865a77e3b800e2df6def2770693dd682527ea5c88476a77dc2261266",
+    "version": "v1.1",
     "scanned": "2026-12-24"
    },
    "online": true
@@ -3106,6 +3296,36 @@
    "online": true
   },
   {
+   "id": "hundun-zhizi",
+   "name": "混沌之子",
+   "name_hant": "混沌之子",
+   "about": "奇幻战国背景的回合制RPG：主角与同伴受命调查蜘蛛神庇护的国度，在探索、战斗与羁绊事件中推进多路线剧情。",
+   "about_hant": "奇幻戰國背景的回合制RPG：主角與同伴受命調查蜘蛛神庇護的國度，在探索、戰鬥與羈絆事件中推進多路線劇情。",
+   "original": "カオスのおとしご",
+   "part": "角色扮演 RPG",
+   "play": [
+    "回合制RPG"
+   ],
+   "score": 0,
+   "hours": 0,
+   "url": "https://huangyouku.com/g/hundun-zhizi",
+   "android": {
+    "file": "hundun-zhizi-android-261221.apk",
+    "size": 868474822,
+    "sha256": "33c37da6c4a1695021ed1621ad7772c36df7adbe03347ff56f68a01f56d658f6",
+    "version": "",
+    "scanned": "2026-12-21"
+   },
+   "windows": {
+    "file": "hundun-zhizi-windows-261116.zip",
+    "size": 905093515,
+    "sha256": "b061146e39506431442f81a4f3e03b19a0e0c07408cd3cd8091c07d17591df5f",
+    "version": "",
+    "scanned": "2026-12-25"
+   },
+   "online": true
+  },
+  {
    "id": "huoyingdeyangzi",
    "name": "火影的养子",
    "name_hant": "火影的養子",
@@ -3365,6 +3585,38 @@
     "sha256": "2cee7849fcf5735145a912abdff72d8ee749786f7bcf2af556b6c76de015fa76",
     "version": "26.10.02",
     "scanned": "2026-12-18"
+   },
+   "online": true
+  },
+  {
+   "id": "jezebel",
+   "name": "淫妇",
+   "name_hant": "淫婦",
+   "about": "在中世纪城市罗斯盖特扮演一名贵族女子，通过对话选择、阴谋与资源管理推动分支剧情的叙事视觉小说。",
+   "about_hant": "在中世紀城市羅斯蓋特扮演一名貴族女子，通過對話選擇、陰謀與資源管理推動分支劇情的敘事視覺小說。",
+   "original": "Jezebel",
+   "part": "剧情冒险",
+   "play": [
+    "视觉小说",
+    "文字冒险多选项",
+    "推理审问"
+   ],
+   "score": 0,
+   "hours": 0,
+   "url": "https://huangyouku.com/g/jezebel",
+   "android": {
+    "file": "jezebel-android-261128.apk",
+    "size": 2013297766,
+    "sha256": "44076c1446fdcb1a089436c5d8deed31698b94428a5a007efe8b6a441bb01fd1",
+    "version": "v2.53",
+    "scanned": "2026-12-26"
+   },
+   "windows": {
+    "file": "jezebel-windows-261128.zip",
+    "size": 2005633112,
+    "sha256": "7ce46ec90840b4f6924cd179664498a485ed7b6fe871d087e9b3601d55053aa3",
+    "version": "v2.53",
+    "scanned": "2026-12-01"
    },
    "online": true
   },
@@ -3907,6 +4159,37 @@
    },
    "windows": null,
    "online": false
+  },
+  {
+   "id": "kindread-the-redburns",
+   "name": "血亲：末日家族的交配",
+   "name_hant": "血親：末日家族的交配",
+   "about": "丧尸末日中，作为小团体唯一男性的主角与两名女性同伴求生，通过对话选项和角色数值推进章节的视觉小说。",
+   "about_hant": "喪屍末日中，作為小團體唯一男性的主角與兩名女性同伴求生，通過對話選項和角色數值推進章節的視覺小說。",
+   "original": "Kindread: The Redburns",
+   "part": "剧情冒险",
+   "play": [
+    "视觉小说",
+    "文字冒险多选项"
+   ],
+   "score": 0,
+   "hours": 0,
+   "url": "https://huangyouku.com/g/kindread-the-redburns",
+   "android": {
+    "file": "kindread-the-redburns-android-261029.apk",
+    "size": 642745326,
+    "sha256": "edc397fb04091ee0eddc685c29d3e7779dd77146485e8efce7aa2ed80e5b60de",
+    "version": "Ch. 5",
+    "scanned": "2026-12-01"
+   },
+   "windows": {
+    "file": "kindread-the-redburns-windows-260904.zip",
+    "size": 619068629,
+    "sha256": "55e9a61fd6eede97caefc27c594903e0dab3c6005956599680fcaa61c350bca2",
+    "version": "Ch. 5",
+    "scanned": "2026-12-26"
+   },
+   "online": true
   },
   {
    "id": "kisaragi-maya",
@@ -5145,6 +5428,38 @@
    "online": true
   },
   {
+   "id": "my-real-desire",
+   "name": "我的真实欲望",
+   "name_hant": "我的真實慾望",
+   "about": "刚毕业的主角搬进合租屋，在互动地图上点选房间与人物、靠对话选项累积各角色关系点的现代都市 3D 沙盒 SLG。",
+   "about_hant": "剛畢業的主角搬進合租屋，在互動地圖上點選房間與人物、靠對話選項累積各角色關係點的現代都市 3D 沙盒 SLG。",
+   "original": "My Real Desire",
+   "part": "自由日程沙盒",
+   "play": [
+    "自由日程沙盒",
+    "恋爱模拟",
+    "点击探索"
+   ],
+   "score": 0,
+   "hours": 0,
+   "url": "https://huangyouku.com/g/my-real-desire",
+   "android": {
+    "file": "my-real-desire-android-250701.apk",
+    "size": 1747530834,
+    "sha256": "f726ad85d2f3a44e5a96fbb05f4e8c3ea7e5011fdf68f5e8e7592e39e6e5eb70",
+    "version": "",
+    "scanned": "2026-12-15"
+   },
+   "windows": {
+    "file": "my-real-desire-windows-250701.zip",
+    "size": 5905459499,
+    "sha256": "ce76d57451988bd9726b207f9d139aa8b82b8665d92b0b0b75ee7192a4ca1287",
+    "version": "",
+    "scanned": "2026-12-23"
+   },
+   "online": true
+  },
+  {
    "id": "my-sister-and-i",
    "name": "我与妹妹",
    "name_hant": "我與妹妹",
@@ -5161,11 +5476,11 @@
    "hours": 0,
    "url": "https://huangyouku.com/g/my-sister-and-i",
    "android": {
-    "file": "my-sister-and-i-android-261206.apk",
-    "size": 3248624474,
-    "sha256": "6343d2bfc45ab5f7815f58c91ff9805b964f12fa08b9a45a7a89d2c74db625b1",
-    "version": "v0.9",
-    "scanned": "2026-12-06"
+    "file": "my-sister-and-i-android-261206b.apk",
+    "size": 3477519873,
+    "sha256": "83cb1d50a43502cdee1fbb66aad960ad890440b52ffd19974a9ec61418e37c8d",
+    "version": "v0.10",
+    "scanned": "2026-12-26"
    },
    "windows": {
     "file": "my-sister-and-i-windows-261225.zip",
@@ -6208,7 +6523,7 @@
    "name_hant": "管理員的窺視",
    "about": "宿舍管理员的日常：修水电、打扫、记事本",
    "about_hant": "宿舍管理員的日常：修水電、打掃、記事本",
-   "original": "Peeping Dorm Manager",
+   "original": "Peeping Dorm Manager 管理人の覗き見",
    "part": "经营养成",
    "play": [
     "点击探索",
@@ -6360,6 +6675,37 @@
    "online": false
   },
   {
+   "id": "polarity",
+   "name": "两极分化：全动态后宫悬疑",
+   "name_hant": "兩極分化：全動態後宮懸疑",
+   "about": "中彩票后搬到 Eastwood 的男性主角，在女子学校训练项目与多段人际关系之间做选择，并追查火灾、袭击与霸凌背后的悬疑事件。",
+   "about_hant": "中彩票後搬到 Eastwood 的男性主角，在女子學校訓練項目與多段人際關係之間做選擇，並追查火災、襲擊與霸凌背後的懸疑事件。",
+   "original": "Polarity",
+   "part": "剧情冒险",
+   "play": [
+    "视觉小说",
+    "文字冒险多选项"
+   ],
+   "score": 0,
+   "hours": 0,
+   "url": "https://huangyouku.com/g/polarity",
+   "android": {
+    "file": "polarity-android-260831.apk",
+    "size": 2121678538,
+    "sha256": "9a3482171e7b1f19b431a56d349fd8787ec4e6b58c83be6c5ae55eb8db20c59b",
+    "version": "v0.4.3",
+    "scanned": "2026-12-26"
+   },
+   "windows": {
+    "file": "polarity-windows-260905.zip",
+    "size": 2087368879,
+    "sha256": "2ae32f586ae912d86e4691b9c666f9e3714874c95363eb0efa1e08567e08eab8",
+    "version": "v0.4.3",
+    "scanned": "2026-12-01"
+   },
+   "online": true
+  },
+  {
    "id": "pony-celes",
    "name": "圣光闪姬马尾天星",
    "name_hant": "聖光閃姬馬尾天星",
@@ -6420,6 +6766,38 @@
     "sha256": "a9bbc4372d2654f17a63c6c865faea7ac43758dd0131caef9790f4f2c7951dfb",
     "version": "v0.4",
     "scanned": "2026-12-24"
+   },
+   "online": true
+  },
+  {
+   "id": "princess-in-the-tower",
+   "name": "高塔公主",
+   "name_hant": "高塔公主",
+   "about": "扮演被女巫奴役的哥布林，在高塔中照料被囚禁的公主，按天推进任务与互动。",
+   "about_hant": "扮演被女巫奴役的哥布林，在高塔中照料被囚禁的公主，按天推進任務與互動。",
+   "original": "Princess in the Tower",
+   "part": "经营养成",
+   "play": [
+    "养成调教",
+    "时间管理",
+    "点击探索"
+   ],
+   "score": 0,
+   "hours": 0,
+   "url": "https://huangyouku.com/g/princess-in-the-tower",
+   "android": {
+    "file": "princess-in-the-tower-android-261226.apk",
+    "size": 2327488464,
+    "sha256": "c8dd6041c0a453e6a658c0ab1667e16e79e7d2ae98bd430286f8a4e2fc483a0a",
+    "version": "1.2",
+    "scanned": "2026-12-26"
+   },
+   "windows": {
+    "file": "princess-in-the-tower-windows-261226.zip",
+    "size": 2457081639,
+    "sha256": "ecfdfda3b80f9922c1d73245377d23eb3e0ae99d1c719f6fd7752bacbcb408cc",
+    "version": "1.2",
+    "scanned": "2026-12-26"
    },
    "online": true
   },
@@ -7550,11 +7928,11 @@
     "scanned": "2026-12-15"
    },
    "windows": {
-    "file": "special-harem-class-windows-260905.zip",
-    "size": 1557134810,
-    "sha256": "4dfb4053e64137b50eba8134b3691a7458d24ffcaf8a96e10c6e0c4d0bb6cbb9",
-    "version": "v0.4.6 P2",
-    "scanned": "2026-12-01"
+    "file": "special-harem-class-windows-261226.zip",
+    "size": 1705340396,
+    "sha256": "b921477a57f0eba1901269ff500e4bf08cf3dd80d3913d0d23a8c7f81918d119",
+    "version": "v0.4.8b",
+    "scanned": "2026-12-26"
    },
    "online": true
   },
@@ -8238,6 +8616,37 @@
    "online": true
   },
   {
+   "id": "the-five-star-stories",
+   "name": "偷窥欲：火辣继妹",
+   "name_hant": "偷窺欲：火辣繼妹",
+   "about": "现代家庭日常中的分支视觉小说，玩家以少年视角与继妹、母亲及亲戚互动并做出选择。",
+   "about_hant": "現代家庭日常中的分支視覺小說，玩家以少年視角與繼妹、母親及親戚互動並做出選擇。",
+   "original": "The Five Star Stories",
+   "part": "剧情冒险",
+   "play": [
+    "视觉小说",
+    "文字冒险多选项"
+   ],
+   "score": 0,
+   "hours": 0,
+   "url": "https://huangyouku.com/g/the-five-star-stories",
+   "android": {
+    "file": "the-five-star-stories-android-261207.apk",
+    "size": 2434667731,
+    "sha256": "fd2efa0184182234dd92c4eb011e1917cc321b96f35f59b039cdd1532e4caccc",
+    "version": "v0.9.0",
+    "scanned": "2026-12-07"
+   },
+   "windows": {
+    "file": "the-five-star-stories-windows-260904.zip",
+    "size": 2401253063,
+    "sha256": "7db25c7f103d944cc5ff00bd9b9d4c87358d270c1123d34483def115d3e619cf",
+    "version": "v0.9.0",
+    "scanned": "2026-12-01"
+   },
+   "online": true
+  },
+  {
    "id": "the-lewdest-house",
    "name": "淫荡之家",
    "name_hant": "淫蕩之家",
@@ -8298,6 +8707,36 @@
     "sha256": "6d301795af3b39d84728d92064e2874c38b45b45b6697f989da86a9ee4217020",
     "version": "v0.9 Full",
     "scanned": "2026-12-01"
+   },
+   "online": true
+  },
+  {
+   "id": "the-session",
+   "name": "诊疗室诱惑：心理医生与女病人的越界肉欲",
+   "name_hant": "診療室誘惑：心理醫生與女病人的越界肉慾",
+   "about": "玩家扮演小镇心理治疗师，在诊疗室里逐章接待女性来访者，以第一人称阅读一部3D渲染的线性视觉小说。",
+   "about_hant": "玩家扮演小鎮心理治療師，在診療室裡逐章接待女性來訪者，以第一人稱閱讀一部3D渲染的線性視覺小說。",
+   "original": "The Session",
+   "part": "剧情冒险",
+   "play": [
+    "视觉小说"
+   ],
+   "score": 0,
+   "hours": 0,
+   "url": "https://huangyouku.com/g/the-session",
+   "android": {
+    "file": "the-session-android-261109.apk",
+    "size": 561323344,
+    "sha256": "667e9cc554d2e4bdb4ab1aaaabdad881e7b31b67a183b5f65ce5a2afb6a77e74",
+    "version": "v1.0",
+    "scanned": "2026-12-25"
+   },
+   "windows": {
+    "file": "the-session-windows-260904.zip",
+    "size": 585222487,
+    "sha256": "a91cb5a9c7692b8ff186f41cfaa9d405274365c8765bb1b464e92f1908fceafc",
+    "version": "v1.0",
+    "scanned": "2026-12-25"
    },
    "online": true
   },
@@ -8521,6 +8960,67 @@
     "scanned": ""
    },
    "online": false
+  },
+  {
+   "id": "training-day",
+   "name": "调教日：紧致小穴的扩张",
+   "name_hant": "調教日：緊緻小穴的擴張",
+   "about": "一部以3DCG动画呈现的短篇线性视觉小说，讲述成年女性维奥莱特在海伦指导下进行训练的故事。",
+   "about_hant": "一部以3DCG動畫呈現的短篇線性視覺小說，講述成年女性維奧萊特在海倫指導下進行訓練的故事。",
+   "original": "Training day",
+   "part": "剧情冒险",
+   "play": [
+    "视觉小说"
+   ],
+   "score": 0,
+   "hours": 0,
+   "url": "https://huangyouku.com/g/training-day",
+   "android": {
+    "file": "training-day-android-261109.apk",
+    "size": 331621743,
+    "sha256": "7c24f6549cedfa3d362831b1dcd39468403f41b169c565deb41a04bea5973648",
+    "version": "v1.0",
+    "scanned": "2026-12-06"
+   },
+   "windows": {
+    "file": "training-day-windows-260906.zip",
+    "size": 341860998,
+    "sha256": "19a553ae60eb6aeeb28851ace2967ee11abedd1d9ca2c2a78a2864168ea62649",
+    "version": "v1.0",
+    "scanned": "2026-12-01"
+   },
+   "online": true
+  },
+  {
+   "id": "true-love-the-game",
+   "name": "沉沦双生：命运之恋",
+   "name_hant": "沉淪雙生：命運之戀",
+   "about": "双主角在现实日常与神秘梦境之间往返，靠对话选项与点数推进剧情的 3DCG 视觉小说。",
+   "about_hant": "雙主角在現實日常與神秘夢境之間往返，靠對話選項與點數推進劇情的 3DCG 視覺小說。",
+   "original": "True Love: The Game",
+   "part": "剧情冒险",
+   "play": [
+    "视觉小说",
+    "文字冒险多选项"
+   ],
+   "score": 0,
+   "hours": 0,
+   "url": "https://huangyouku.com/g/true-love-the-game",
+   "android": {
+    "file": "true-love-the-game-android-260831.apk",
+    "size": 1509365926,
+    "sha256": "1d2d7dbd25adf6664038150b5ea28517de37f14ea75caeeb9cd48e8505cf2339",
+    "version": "Ch.1 v0.35",
+    "scanned": "2026-12-01"
+   },
+   "windows": {
+    "file": "true-love-the-game-windows-260905.zip",
+    "size": 1527933688,
+    "sha256": "287bc9f5bfe390effef63d9cb26e0bff39ace82120942993ffd13c56ffdbaa4a",
+    "version": "Ch.1 v0.35",
+    "scanned": "2026-12-24"
+   },
+   "online": true
   },
   {
    "id": "tsukikage-no-simulacre",
@@ -8980,7 +9480,7 @@
     "version": "v21.0.0 wip.8642",
     "scanned": "2026-12-25"
    },
-   "online": false
+   "online": true
   },
   {
    "id": "xiasepaoying",
@@ -9551,6 +10051,132 @@
  "changes": [
   [
    "2026-12-26",
+   "my-real-desire",
+   "我的真实欲望",
+   "我的真實慾望",
+   "新增"
+  ],
+  [
+   "2026-12-26",
+   "special-harem-class",
+   "特别后宫班",
+   "特別後宮班",
+   "换了电脑版，v0.4.6 P2 → v0.4.8b"
+  ],
+  [
+   "2026-12-26",
+   "my-sister-and-i",
+   "我与妹妹",
+   "我與妹妹",
+   "换了安卓包，v0.9 → v0.10"
+  ],
+  [
+   "2026-12-26",
+   "the-five-star-stories",
+   "偷窥欲：火辣继妹",
+   "偷窺欲：火辣繼妹",
+   "新增"
+  ],
+  [
+   "2026-12-26",
+   "true-love-the-game",
+   "沉沦双生：命运之恋",
+   "沉淪雙生：命運之戀",
+   "新增"
+  ],
+  [
+   "2026-12-26",
+   "coffee-break",
+   "咖啡时间：神秘诱惑",
+   "咖啡時間：神秘誘惑",
+   "新增"
+  ],
+  [
+   "2026-12-26",
+   "jezebel",
+   "淫妇",
+   "淫婦",
+   "新增"
+  ],
+  [
+   "2026-12-26",
+   "going-over",
+   "跨界沉沦：性爱摔跤秀",
+   "跨界沉淪：性愛摔跤秀",
+   "新增"
+  ],
+  [
+   "2026-12-26",
+   "hundun-zhizi",
+   "混沌之子",
+   "混沌之子",
+   "新增"
+  ],
+  [
+   "2026-12-26",
+   "princess-in-the-tower",
+   "高塔公主",
+   "高塔公主",
+   "新增"
+  ],
+  [
+   "2026-12-26",
+   "angelite",
+   "天使石",
+   "天使石",
+   "新增"
+  ],
+  [
+   "2026-12-26",
+   "polarity",
+   "两极分化：全动态后宫悬疑",
+   "兩極分化：全動態後宮懸疑",
+   "新增"
+  ],
+  [
+   "2026-12-26",
+   "friendship-with-benefits",
+   "炮友关系：肉体之交",
+   "炮友關係：肉體之交",
+   "新增"
+  ],
+  [
+   "2026-12-26",
+   "erren-shenghuo",
+   "二人生活",
+   "二人生活",
+   "新增"
+  ],
+  [
+   "2026-12-26",
+   "bodycount",
+   "斩男无数：快感与生存",
+   "斬男無數：快感與生存",
+   "新增"
+  ],
+  [
+   "2026-12-26",
+   "kindread-the-redburns",
+   "血亲：末日家族的交配",
+   "血親：末日家族的交配",
+   "新增"
+  ],
+  [
+   "2026-12-26",
+   "training-day",
+   "调教日：紧致小穴的扩张",
+   "調教日：緊緻小穴的擴張",
+   "新增"
+  ],
+  [
+   "2026-12-26",
+   "the-session",
+   "诊疗室诱惑：心理医生与女病人的越界肉欲",
+   "診療室誘惑：心理醫生與女病人的越界肉慾",
+   "新增"
+  ],
+  [
+   "2026-12-26",
    "peepingdormmanager",
    "管理员的窥视",
    "管理員的窺視",
@@ -9702,132 +10328,6 @@
    "堕落精灵·芙蕾雅",
    "墮落精靈·芙蕾雅",
    "换了安卓包"
-  ],
-  [
-   "2026-12-26",
-   "duoluojingling",
-   "堕落精灵·芙蕾雅",
-   "墮落精靈·芙蕾雅",
-   "换了电脑版"
-  ],
-  [
-   "2026-12-26",
-   "xiarichuanshuo",
-   "夏日传说",
-   "夏日傳說",
-   "换了安卓包"
-  ],
-  [
-   "2026-12-26",
-   "saileika",
-   "为了不被发现穿着裸大衣的塞雷卡",
-   "為了不被發現穿著裸大衣的塞雷卡",
-   "换了电脑版"
-  ],
-  [
-   "2026-12-26",
-   "beideyuchang",
-   "背德浴场",
-   "背德浴場",
-   "换了电脑版"
-  ],
-  [
-   "2026-12-26",
-   "xiasepaoying",
-   "夏色泡影",
-   "夏色泡影",
-   "换了安卓包"
-  ],
-  [
-   "2026-12-26",
-   "monstergirlquest",
-   "勇者大战魔物娘",
-   "勇者大戰魔物娘",
-   "换了安卓包"
-  ],
-  [
-   "2026-12-26",
-   "peepingofficeworker",
-   "办公室的窥视",
-   "辦公室的窺視",
-   "换了安卓包"
-  ],
-  [
-   "2026-12-26",
-   "cursedarmor",
-   "诅咒铠甲",
-   "詛咒鎧甲",
-   "换了安卓包"
-  ],
-  [
-   "2026-12-26",
-   "1roomrunawaygirl",
-   "1room 家出少女",
-   "1room 家出少女",
-   "换了安卓包"
-  ],
-  [
-   "2026-12-26",
-   "1roomrunawaygirl",
-   "1room 家出少女",
-   "1room 家出少女",
-   "换了电脑版"
-  ],
-  [
-   "2026-12-26",
-   "kubeierdejiasuo",
-   "库贝尔的枷锁",
-   "庫貝爾的枷鎖",
-   "换了安卓包"
-  ],
-  [
-   "2026-12-26",
-   "toweroftrample",
-   "践踏之塔",
-   "踐踏之塔",
-   "换了安卓包"
-  ],
-  [
-   "2026-12-26",
-   "toweroftrample",
-   "践踏之塔",
-   "踐踏之塔",
-   "换了电脑版，v1.18.0.4 → v1.3.1"
-  ],
-  [
-   "2026-12-26",
-   "succubussuccessor",
-   "魅魔继承者",
-   "魅魔繼承者",
-   "换了电脑版"
-  ],
-  [
-   "2026-12-26",
-   "zombiesretreat",
-   "僵尸生活",
-   "殭屍生活",
-   "新增"
-  ],
-  [
-   "2026-12-26",
-   "desertstalker",
-   "沙漠追猎者",
-   "沙漠追獵者",
-   "新增"
-  ],
-  [
-   "2026-12-26",
-   "princesssynergy",
-   "公主协同效应",
-   "公主協同效應",
-   "新增"
-  ],
-  [
-   "2026-12-26",
-   "ntrlegend",
-   "NTR传说",
-   "NTR傳說",
-   "新增"
   ]
  ]
 }
